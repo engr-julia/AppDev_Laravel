@@ -18,18 +18,21 @@ This documentation covers the development of a custom task management dashboard 
 The project is running on **Laravel 13**. The default welcome page confirms that the local development environment is set up correctly.
 
 ![Laravel 13 Welcome Page](images/1.jpg)
+
 *The default Laravel 13 welcome screen confirming successful installation.*
 
 ## 2. Authentication System
 A standard Login screen has been implemented using a Laravel starter kit.
 
 ![Laravel Authentication](images/2.jpg)
+
 *Secure login interface with email, password, and "Remember me" functionality.*
 
 ## 3. "The Nexus" Dashboard
 This custom-built task management tool, titled **"The Nexus: My External Brain,"** serves as the primary application interface.
 
 ![The Nexus Dashboard](images/3.jpg)
+
 *The main Nexus dashboard showing the task creation form and the active project list.*
 
 ### Core Functionalities
@@ -39,42 +42,52 @@ The application demonstrates full CRUD capabilities:
 * **Feedback**: Visual success alerts confirm actions.
 
 ![Updating Task](images/4.jpg)
+
 *The edit interface allowing users to modify existing task details.*
 
 ![Update Confirmation](images/5.jpg)
+
 *Flash message confirming that a task has been updated successfully.*
 
 ### Navigation and Organization
 The sidebar allows for quick navigation between different task statuses.
 
 ![Filtering Tasks](images/6.jpg)
+
 *Navigation menu used to filter tasks by status (To Do, In Progress, Completed).*
 
 ## 4. The Vault (Archiving System)
 A specialized section for managing deleted or completed tasks with a restoration option.
 
 ![Moving to Vault Confirmation](images/7.jpg)
+
 *System prompt asking for user confirmation before moving a task to the Vault.*
 
 ![Move Success Feedback](images/8.jpg)
+
 *Visual confirmation indicating a task has been successfully moved to the Vault.*
 
 ![Vault Interface](images/9.jpg)
+
 *The Vault view, listing archived "Deleted Memories" with their original timestamps.*
 
 ![Reviving Task](images/10.jpg)
+
 *The restoration process used to revive an archived task back to the active list.*
 
 ## 5. System Management & Cleanup
 Additional views focusing on bulk management and system state.
 
 ![Task Selection](images/11.jpg)
+
 *Checkbox selection system for managing multiple tasks simultaneously.*
 
 ![Action Confirmation](images/12.jpg)
+
 *Final confirmation dialog for permanent deletions or bulk status updates.*
 
 ![Empty State View](images/13.jpg)
+
 *Dashboard view showing the "Empty State" when no tasks are currently pending.*
 
 ---
